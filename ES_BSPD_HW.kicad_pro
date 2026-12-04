@@ -508,7 +508,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "BSPD_EM-X.kicad_pro",
+    "filename": "ES_BSPD_HW.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -699,8 +699,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "BSPD_EM-X.kicad_sch",
-        "name": "BSPD_EM-X",
+        "filename": "ES_BSPD_HW.kicad_sch",
+        "name": "ES_BSPD_HW",
         "uuid": "b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
       }
     ],
@@ -710,7 +710,7 @@
   "sheets": [
     [
       "b0d7ceae-0d9d-442d-8671-f7c27f3017ee",
-      "BSPD_2.0"
+      "ES_BSPD_HW"
     ]
   ],
   "text_variables": {},

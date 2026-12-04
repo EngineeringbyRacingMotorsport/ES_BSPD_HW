@@ -11009,7 +11009,7 @@
 			(uuid "5318d89f-6a81-4539-a5d4-50631a3c5af8")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0165")
 					(unit 1)
@@ -11088,7 +11088,7 @@
 			(uuid "7d7e2911-ce52-4eb3-a879-cde98fe3cb20")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R33")
 					(unit 1)
@@ -11176,7 +11176,7 @@
 			(uuid "f2fc2464-22a5-4d65-ba03-bc39b0e7a839")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "Q2")
 					(unit 1)
@@ -11292,7 +11292,7 @@
 			(uuid "ac9ac150-666f-4bbd-abb3-1a654259cc0f")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "U9")
 					(unit 1)
@@ -11372,7 +11372,7 @@
 			(uuid "d4606e7c-4f0e-4038-aa54-be7b21446c67")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "D12")
 					(unit 1)
@@ -11450,7 +11450,7 @@
 			(uuid "0a18022f-d913-47b9-9306-5bd1d4f5a043")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0110")
 					(unit 1)
@@ -11529,7 +11529,7 @@
 			(uuid "ce3c6306-b69b-43cb-a232-509cd5b1a7d6")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "H1")
 					(unit 1)
@@ -11609,7 +11609,7 @@
 			(uuid "cce8e65d-ca44-4adf-8072-b2c0f53bf616")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R8")
 					(unit 1)
@@ -11687,7 +11687,7 @@
 			(uuid "bef660e3-7a7e-462c-b3ef-dc943863233e")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR01")
 					(unit 1)
@@ -11766,7 +11766,7 @@
 			(uuid "043ba096-9db8-42e8-9d48-72cac3ec8975")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R29")
 					(unit 1)
@@ -11882,7 +11882,7 @@
 			(uuid "ac9ac150-666f-4bbd-abb3-1a654259cc10")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "U9")
 					(unit 3)
@@ -11975,7 +11975,7 @@
 			(uuid "b84a1cc1-6e03-4438-b06d-26a8acd551b6")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "D3")
 					(unit 1)
@@ -12091,7 +12091,7 @@
 			(uuid "0a4c7291-84fe-4592-9711-63fabaf14321")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "U4")
 					(unit 4)
@@ -12169,7 +12169,7 @@
 			(uuid "526a82e4-1489-4f68-90cd-6c6d956f892e")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0101")
 					(unit 1)
@@ -12247,7 +12247,7 @@
 			(uuid "2f336abb-3101-4231-b717-747771e2e1a8")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0116")
 					(unit 1)
@@ -12326,7 +12326,7 @@
 			(uuid "a0018b6f-d26f-4181-b94b-817d431cc43f")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R16")
 					(unit 1)
@@ -12424,7 +12424,7 @@
 			(uuid "da8f6cc9-c8ed-4b8c-add7-094943d86a40")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "U7")
 					(unit 1)
@@ -12524,7 +12524,7 @@
 			(uuid "e65ef945-613f-4e13-af23-6cbc8fa76388")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "K1")
 					(unit 1)
@@ -12617,7 +12617,7 @@
 			(uuid "33138b22-7bf9-4f42-8221-93d5702e8435")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "D4")
 					(unit 1)
@@ -12697,7 +12697,7 @@
 			(uuid "7ed67b6a-6318-428c-8493-242d5909bc42")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R21")
 					(unit 1)
@@ -12776,7 +12776,7 @@
 			(uuid "11059195-4c0d-4227-a16a-36c068cfbade")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR017")
 					(unit 1)
@@ -12854,7 +12854,7 @@
 			(uuid "df72b61a-789f-4239-8b57-da6a89655e35")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0143")
 					(unit 1)
@@ -12932,7 +12932,7 @@
 			(uuid "8e9112cf-7ef9-4ce3-aa3b-3a52e2280ed1")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR094")
 					(unit 1)
@@ -13014,7 +13014,7 @@
 			(uuid "b45ea0c6-be1c-40d1-848f-3c44ebe6008f")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R41")
 					(unit 1)
@@ -13092,7 +13092,7 @@
 			(uuid "a53aae3d-2c3c-4205-9778-abbee994a319")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR04")
 					(unit 1)
@@ -13170,7 +13170,7 @@
 			(uuid "003f33a2-73d2-4e41-979a-4c66740dac33")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0136")
 					(unit 1)
@@ -13200,7 +13200,7 @@
 				)
 			)
 		)
-		(property "Value" "56"
+		(property "Value" "1k"
 			(at 339.09 232.41 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13250,7 +13250,7 @@
 			(uuid "b05a0fa3-0c9a-4573-8883-589c9abce55b")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R7")
 					(unit 1)
@@ -13331,7 +13331,7 @@
 			(uuid "935a4c92-837f-4631-882c-06ae9ae2923d")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "C12")
 					(unit 1)
@@ -13409,7 +13409,7 @@
 			(uuid "6fa8fd7b-9dde-49b9-8bc1-0aa380ece1c6")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR03")
 					(unit 1)
@@ -13494,7 +13494,7 @@
 			(uuid "babfc065-47c7-4314-9fd5-92eddb10056e")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "SW2")
 					(unit 1)
@@ -13572,7 +13572,7 @@
 			(uuid "fd6d93cf-ac1b-45eb-b1c8-aa2673c70f82")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0174")
 					(unit 1)
@@ -13651,7 +13651,7 @@
 			(uuid "2a9cf50a-98a9-42b6-8170-b67f9d8cb33b")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R10")
 					(unit 1)
@@ -13730,7 +13730,7 @@
 			(uuid "ff44116d-de3f-4b16-aa5f-d0914332989f")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "F1")
 					(unit 1)
@@ -13808,7 +13808,7 @@
 			(uuid "21797d72-4621-43b1-a2fe-cea87bcaa151")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR056")
 					(unit 1)
@@ -13886,7 +13886,7 @@
 			(uuid "ea8bc2a4-a4a3-4c22-bf34-f359d4626043")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0121")
 					(unit 1)
@@ -13916,7 +13916,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMAJ17A"
+		(property "Value" "TVS 12V"
 			(at 91.948 96.012 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13967,7 +13967,7 @@
 			(uuid "09f9b1fa-35b7-4cbc-9dba-67e909dd68df")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "D16")
 					(unit 1)
@@ -14045,7 +14045,7 @@
 			(uuid "3a392b2b-0dd6-4900-9a5e-5a40f4c926f2")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0113")
 					(unit 1)
@@ -14123,7 +14123,7 @@
 			(uuid "2c52422a-c214-480f-bc8a-ead7ba55e7e9")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0150")
 					(unit 1)
@@ -14201,7 +14201,7 @@
 			(uuid "f2249f3b-2808-4e84-beef-6ca343708c5c")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0129")
 					(unit 1)
@@ -14279,7 +14279,7 @@
 			(uuid "9f4bdb6e-5fd5-4019-bed8-04862a6158cc")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0103")
 					(unit 1)
@@ -14357,7 +14357,7 @@
 			(uuid "24a7922c-1348-40d9-833f-56b322f19685")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0146")
 					(unit 1)
@@ -14435,7 +14435,7 @@
 			(uuid "fa2f02fc-90b3-4df8-875a-1633501bbc58")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0102")
 					(unit 1)
@@ -14528,7 +14528,7 @@
 			(uuid "587e0b11-e339-4957-b6df-12314277b528")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "D2")
 					(unit 1)
@@ -14616,7 +14616,7 @@
 			(uuid "7c89209e-a02a-475c-a113-a7f674dcc151")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "Q7")
 					(unit 1)
@@ -14698,7 +14698,7 @@
 			(uuid "e9479425-837c-4a22-986f-27ed0f74c8a2")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R45")
 					(unit 1)
@@ -14777,7 +14777,7 @@
 			(uuid "511a1a14-a844-4cd2-afc8-94f6b215a373")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R35")
 					(unit 1)
@@ -14808,7 +14808,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMAJ17A"
+		(property "Value" "TVS 12V"
 			(at 86.36 50.7999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14859,7 +14859,7 @@
 			(uuid "26d2549e-d04b-4144-bb53-877362e5d68f")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "D14")
 					(unit 1)
@@ -14889,7 +14889,7 @@
 				)
 			)
 		)
-		(property "Value" "56"
+		(property "Value" "1k"
 			(at 284.48 232.41 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14939,7 +14939,7 @@
 			(uuid "61ed6e5e-1ce8-4ce9-beb5-10806501b0c6")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R3")
 					(unit 1)
@@ -15018,7 +15018,7 @@
 			(uuid "96390d13-c4a2-4e2c-836e-ca93fabe15fc")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR012")
 					(unit 1)
@@ -15096,7 +15096,7 @@
 			(uuid "870bcbce-5576-4e13-9fd0-6c886f6e5548")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0166")
 					(unit 1)
@@ -15175,7 +15175,7 @@
 			(uuid "caf73f73-f950-4aff-bc8b-b4010dbcf936")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R18")
 					(unit 1)
@@ -15253,7 +15253,7 @@
 			(uuid "74ca6f4b-5914-4647-9cb4-b8ea8ee974b7")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR08")
 					(unit 1)
@@ -15371,7 +15371,7 @@
 			(uuid "0a4c7291-84fe-4592-9711-63fabaf14322")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "U4")
 					(unit 5)
@@ -15469,7 +15469,7 @@
 			(uuid "da8f6cc9-c8ed-4b8c-add7-094943d86a41")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "U7")
 					(unit 2)
@@ -15549,7 +15549,7 @@
 			(uuid "92c59cfe-7f9f-4e12-b902-7e7194ee8b09")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R20")
 					(unit 1)
@@ -15627,7 +15627,7 @@
 			(uuid "7faa355f-800f-4180-bc5e-2039410b1efd")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0124")
 					(unit 1)
@@ -15745,7 +15745,7 @@
 			(uuid "ac9ac150-666f-4bbd-abb3-1a654259cc11")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "U9")
 					(unit 5)
@@ -15826,7 +15826,7 @@
 			(uuid "bbff579f-2a04-4dc7-b4cf-cd326af97146")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "C18")
 					(unit 1)
@@ -15924,7 +15924,7 @@
 			(uuid "76e119c2-6cf9-466e-aa2b-6f6f1ef8b258")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "U1")
 					(unit 1)
@@ -16003,7 +16003,7 @@
 			(uuid "72e7f825-40af-4003-990b-fa9cd8423436")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R19")
 					(unit 1)
@@ -16103,7 +16103,7 @@
 			(uuid "da8f6cc9-c8ed-4b8c-add7-094943d86a42")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "U7")
 					(unit 3)
@@ -16182,7 +16182,7 @@
 			(uuid "78152d00-cba6-4b66-9555-db2521d4484f")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R25")
 					(unit 1)
@@ -16263,7 +16263,7 @@
 			(uuid "c0927d59-8fba-4222-b5a7-554ff4c32534")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "C19")
 					(unit 1)
@@ -16342,7 +16342,7 @@
 			(uuid "91ac21b2-8dfa-4329-9cfc-9e8c1c6d1349")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0163")
 					(unit 1)
@@ -16420,7 +16420,7 @@
 			(uuid "cdd4d66e-1acd-4567-8c8b-9a7c29c20e2b")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0168")
 					(unit 1)
@@ -16500,7 +16500,7 @@
 			(uuid "9681c6e8-f861-4cd8-b4bc-9cb08cdee9ce")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R1")
 					(unit 1)
@@ -16578,7 +16578,7 @@
 			(uuid "64097f8b-722a-4741-acfc-56464f323cf8")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0140")
 					(unit 1)
@@ -16694,7 +16694,7 @@
 			(uuid "c27c32d6-3788-45a9-b365-43dd64078f2f")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "U5")
 					(unit 1)
@@ -16810,7 +16810,7 @@
 			(uuid "0a4c7291-84fe-4592-9711-63fabaf14323")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "U4")
 					(unit 2)
@@ -16888,7 +16888,7 @@
 			(uuid "af183f56-b5a1-441d-bc28-1f7dd3997caa")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0161")
 					(unit 1)
@@ -16967,7 +16967,7 @@
 			(uuid "05269c95-786d-4319-bee1-8375fdb19340")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R12")
 					(unit 1)
@@ -17045,7 +17045,7 @@
 			(uuid "bc0f7865-9b84-417b-a0cb-be23885d4657")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0169")
 					(unit 1)
@@ -17126,7 +17126,7 @@
 			(uuid "a0978ac9-9860-4965-9c74-4ead95f78de2")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R43")
 					(unit 1)
@@ -17204,7 +17204,7 @@
 			(uuid "f1eb526d-976a-423f-ac58-4116316861b3")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0176")
 					(unit 1)
@@ -17292,7 +17292,7 @@
 			(uuid "1fd98b68-3245-44e5-95f9-50cd027b478e")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "Q5")
 					(unit 1)
@@ -17371,7 +17371,7 @@
 			(uuid "3de270dd-4b84-4000-8beb-b9ad13f717b5")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R28")
 					(unit 1)
@@ -17469,7 +17469,7 @@
 			(uuid "557ad34e-c58f-47c1-9093-4b62839d12e0")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "U8")
 					(unit 2)
@@ -17562,7 +17562,7 @@
 			(uuid "4f2b54f7-403a-4801-8d1c-6c6f26c74c68")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "D1")
 					(unit 1)
@@ -17641,7 +17641,7 @@
 			(uuid "24b82a0e-621c-4f1f-9088-2e8df3d3aef2")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R37")
 					(unit 1)
@@ -17719,7 +17719,7 @@
 			(uuid "a24839e7-2d30-40ac-84d4-2dc908cfdbc2")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0164")
 					(unit 1)
@@ -17800,7 +17800,7 @@
 			(uuid "c21d0400-fd81-405b-81fa-a977ac815e33")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "C16")
 					(unit 1)
@@ -17881,7 +17881,7 @@
 			(uuid "389c7758-61f3-4262-bad8-b8b047fb28e8")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "C3")
 					(unit 1)
@@ -17959,7 +17959,7 @@
 			(uuid "b192ae02-22a8-4322-82ac-337b9ed8f64b")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR059")
 					(unit 1)
@@ -18037,7 +18037,7 @@
 			(uuid "ba577792-bd8a-4a16-88ab-eeb021fd1043")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR07")
 					(unit 1)
@@ -18115,7 +18115,7 @@
 			(uuid "e1e690ea-5e6c-4e94-a269-49a77789d4fd")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR016")
 					(unit 1)
@@ -18195,7 +18195,7 @@
 			(uuid "33bb5b4a-a269-4b98-aae0-6e1aa8ce7995")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R40")
 					(unit 1)
@@ -18273,7 +18273,7 @@
 			(uuid "e6632169-26ba-4ab8-820a-41df66039c19")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0151")
 					(unit 1)
@@ -18352,7 +18352,7 @@
 			(uuid "2fc6f411-0e88-4bae-8079-a4a8ac33dff0")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "H3")
 					(unit 1)
@@ -18431,7 +18431,7 @@
 			(uuid "cdbddff6-dede-4404-b255-0c7488752579")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "TP5")
 					(unit 1)
@@ -18509,7 +18509,7 @@
 			(uuid "e6e75269-7a6a-4408-9524-1193345563a1")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0177")
 					(unit 1)
@@ -18588,7 +18588,7 @@
 			(uuid "7c9f3174-e5e4-4621-b40e-d2bed5b88094")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R17")
 					(unit 1)
@@ -18666,7 +18666,7 @@
 			(uuid "51514aca-add9-4ebc-b819-7da4d5eda422")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0175")
 					(unit 1)
@@ -18784,7 +18784,7 @@
 			(uuid "fcab9f67-9ec7-448e-9541-cc2eb616504e")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "U6")
 					(unit 5)
@@ -18862,7 +18862,7 @@
 			(uuid "0bf0f19f-db25-479f-b86c-333bd1d67c78")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR09")
 					(unit 1)
@@ -18943,7 +18943,7 @@
 			(uuid "5d4ac441-4127-4c6e-a038-c0446099ab93")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "C6")
 					(unit 1)
@@ -19021,7 +19021,7 @@
 			(uuid "136d29e6-76e8-4088-82d7-9d56e7e3fa1f")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR018")
 					(unit 1)
@@ -19099,7 +19099,7 @@
 			(uuid "e03af2d7-344f-4798-a0c3-70ce6b4ed878")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR021")
 					(unit 1)
@@ -19179,7 +19179,7 @@
 			(uuid "4d937f5b-f561-4cec-8d49-c35ee6884ff7")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R2")
 					(unit 1)
@@ -19260,7 +19260,7 @@
 			(uuid "6eb3f6e6-fc35-4a1e-b6b7-3a0a07926c1d")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "C14")
 					(unit 1)
@@ -19345,7 +19345,7 @@
 			(uuid "301468ae-64bc-467c-8991-d58738dbf582")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "U2")
 					(unit 1)
@@ -19424,7 +19424,7 @@
 			(uuid "5e01f9e8-52e9-479c-b9e9-228545a293fc")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R30")
 					(unit 1)
@@ -19455,7 +19455,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMAJ17A"
+		(property "Value" "TVS 5V"
 			(at 214.63 50.7999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19506,7 +19506,7 @@
 			(uuid "d537cb45-195d-400b-aa4c-d2906e80cdd1")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "D9")
 					(unit 1)
@@ -19585,7 +19585,7 @@
 			(uuid "2589aa61-918b-4cc9-8ae0-3c8f635b81e6")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0128")
 					(unit 1)
@@ -19663,7 +19663,7 @@
 			(uuid "cb41afba-e29f-478d-95fd-2522cc57cc10")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0109")
 					(unit 1)
@@ -19742,7 +19742,7 @@
 			(uuid "a8141a3c-11c6-44ba-a349-f4c178f28a2c")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R26")
 					(unit 1)
@@ -19828,7 +19828,7 @@
 			(uuid "442760a2-9f2c-4115-9878-062a7359e987")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "J1")
 					(unit 1)
@@ -19909,7 +19909,7 @@
 			(uuid "0718b593-4f29-43ef-9690-74c3b3d6ed10")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "D8")
 					(unit 1)
@@ -19987,7 +19987,7 @@
 			(uuid "6983177c-45d0-4e15-9b20-abea546067d2")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR015")
 					(unit 1)
@@ -20066,7 +20066,7 @@
 			(uuid "2601524b-c8e2-4e01-8daf-85e689dfbf1c")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "TP3")
 					(unit 1)
@@ -20145,7 +20145,7 @@
 			(uuid "0f8725e9-8cae-48cf-96a0-ac04c0f04f35")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R9")
 					(unit 1)
@@ -20223,7 +20223,7 @@
 			(uuid "9d6d5d93-d202-486f-a899-587ddefa4887")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0152")
 					(unit 1)
@@ -20339,7 +20339,7 @@
 			(uuid "fcab9f67-9ec7-448e-9541-cc2eb616504f")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "U6")
 					(unit 1)
@@ -20439,7 +20439,7 @@
 			(uuid "557ad34e-c58f-47c1-9093-4b62839d12e1")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "U8")
 					(unit 3)
@@ -20517,7 +20517,7 @@
 			(uuid "dec352ea-0180-407a-8387-c27120f200d9")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0122")
 					(unit 1)
@@ -20602,7 +20602,7 @@
 			(uuid "b3e3e755-ef87-41b1-913a-e1f538d40ed1")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "U3")
 					(unit 1)
@@ -20685,7 +20685,7 @@
 			(uuid "a2024ddb-d73e-4516-a9d7-b5e212caab74")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "SW1")
 					(unit 1)
@@ -20763,7 +20763,7 @@
 			(uuid "103f8682-3796-4a95-a4e3-a81cedc43046")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0135")
 					(unit 1)
@@ -20842,7 +20842,7 @@
 			(uuid "fada836e-ae53-49d3-8172-a72cd5378a68")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR025")
 					(unit 1)
@@ -20921,7 +20921,7 @@
 			(uuid "7ad44760-bcfe-4caa-a334-b5b649bd253e")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R11")
 					(unit 1)
@@ -20999,7 +20999,7 @@
 			(uuid "0abe2c5b-6ac9-4bf2-8738-5fe3bb8da219")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR023")
 					(unit 1)
@@ -21080,7 +21080,7 @@
 			(uuid "9cb047c4-1194-41f7-b913-8e981f40a172")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "C1")
 					(unit 1)
@@ -21168,7 +21168,7 @@
 			(uuid "2c3d1ca7-d870-400a-aadd-4ebf72f339c0")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "Q4")
 					(unit 1)
@@ -21198,7 +21198,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMAJ17A"
+		(property "Value" "TVS 12V"
 			(at 89.662 58.9281 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21249,7 +21249,7 @@
 			(uuid "c42db294-de82-4026-8680-713bff03180b")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "D13")
 					(unit 1)
@@ -21328,7 +21328,7 @@
 			(uuid "f9b9334c-94fa-4ab6-81af-0af51f136d37")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R38")
 					(unit 1)
@@ -21406,7 +21406,7 @@
 			(uuid "6e9e5156-2033-4e75-a0f0-6958ac19c753")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR011")
 					(unit 1)
@@ -21499,7 +21499,7 @@
 			(uuid "463b1291-8d70-4bc6-87ed-8e70aeb44060")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "D7")
 					(unit 1)
@@ -21577,7 +21577,7 @@
 			(uuid "c26ab84b-827d-4e61-bf97-85b920ce9836")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0141")
 					(unit 1)
@@ -21655,7 +21655,7 @@
 			(uuid "ca8fd891-4490-43eb-a360-57d12ba91d23")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0155")
 					(unit 1)
@@ -21748,7 +21748,7 @@
 			(uuid "ceb9c0a0-e4f3-44ed-8fd4-c958a99480c7")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "D6")
 					(unit 1)
@@ -21841,7 +21841,7 @@
 			(uuid "23088421-826b-4e5d-aff6-d226b60f42ac")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "D11")
 					(unit 1)
@@ -21919,7 +21919,7 @@
 			(uuid "32371306-2c65-477c-9811-d7f53225ba3d")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "TP13")
 					(unit 1)
@@ -21997,7 +21997,7 @@
 			(uuid "30399fed-305b-4212-9ae8-36acd854ba26")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR024")
 					(unit 1)
@@ -22027,7 +22027,7 @@
 				)
 			)
 		)
-		(property "Value" "56"
+		(property "Value" "1k"
 			(at 339.09 204.47 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22077,7 +22077,7 @@
 			(uuid "ef0580ff-8187-4f22-a9b8-7f206280dd83")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R5")
 					(unit 1)
@@ -22170,7 +22170,7 @@
 			(uuid "be150408-cb71-444f-b30d-92bc9955314b")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "D5")
 					(unit 1)
@@ -22252,7 +22252,7 @@
 			(uuid "846b27d0-e553-4498-94aa-c038c6baf2ab")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R44")
 					(unit 1)
@@ -22334,7 +22334,7 @@
 			(uuid "9b73d17d-84b9-4a86-bd7a-e34bf198bf2e")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R39")
 					(unit 1)
@@ -22412,7 +22412,7 @@
 			(uuid "0eb096a8-0e74-455d-95a9-a04a722a979e")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR02")
 					(unit 1)
@@ -22500,7 +22500,7 @@
 			(uuid "dfa5e444-99e1-4554-ad4c-f3d30bf6381b")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "Q3")
 					(unit 1)
@@ -22581,7 +22581,7 @@
 			(uuid "7b6dfbae-4014-475c-b5c7-d3b2b3c6ada9")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "C4")
 					(unit 1)
@@ -22659,7 +22659,7 @@
 			(uuid "3bfc7ffb-4bc2-4d1d-a676-b51d49f31ffc")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0108")
 					(unit 1)
@@ -22738,7 +22738,7 @@
 			(uuid "af785318-e077-4ca0-873f-dd35871aabb5")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R15")
 					(unit 1)
@@ -22816,7 +22816,7 @@
 			(uuid "53408ce4-39d0-48c5-97c4-bd9ae64a7dea")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0156")
 					(unit 1)
@@ -22894,7 +22894,7 @@
 			(uuid "cb3c951d-e055-421b-abd2-6fe2152fbb88")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR06")
 					(unit 1)
@@ -22973,7 +22973,7 @@
 			(uuid "aefb9907-705c-4066-8269-c5c51c367164")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R13")
 					(unit 1)
@@ -23053,7 +23053,7 @@
 			(uuid "39409cd8-08f3-49b3-bd1f-0d0ad8415279")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R22")
 					(unit 1)
@@ -23131,7 +23131,7 @@
 			(uuid "3688387a-b93f-49eb-81db-76708550fdbb")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0173")
 					(unit 1)
@@ -23212,7 +23212,7 @@
 			(uuid "58eb2c4e-f65c-4842-8f0b-6135c65e599d")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "C2")
 					(unit 1)
@@ -23290,7 +23290,7 @@
 			(uuid "68e4f0c5-7391-4634-8e37-67c370c84ab9")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0147")
 					(unit 1)
@@ -23390,7 +23390,7 @@
 			(uuid "76e119c2-6cf9-466e-aa2b-6f6f1ef8b259")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "U1")
 					(unit 3)
@@ -23468,7 +23468,7 @@
 			(uuid "7d7044ce-566a-40e9-bb47-8dcb0935c9d6")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0149")
 					(unit 1)
@@ -23556,7 +23556,7 @@
 			(uuid "9722b21b-277d-4f6c-83ac-1051d6791b62")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "Q1")
 					(unit 1)
@@ -23672,7 +23672,7 @@
 			(uuid "0a4c7291-84fe-4592-9711-63fabaf14324")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "U4")
 					(unit 3)
@@ -23750,7 +23750,7 @@
 			(uuid "d1961dc5-405f-4280-9a00-24b0677a65b8")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0158")
 					(unit 1)
@@ -23848,7 +23848,7 @@
 			(uuid "76e119c2-6cf9-466e-aa2b-6f6f1ef8b25a")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "U1")
 					(unit 2)
@@ -23926,7 +23926,7 @@
 			(uuid "e0e45bd1-eac9-46b0-ba7a-c442c20bc02e")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0125")
 					(unit 1)
@@ -24042,7 +24042,7 @@
 			(uuid "c27c32d6-3788-45a9-b365-43dd64078f30")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "U5")
 					(unit 4)
@@ -24120,7 +24120,7 @@
 			(uuid "5b4ea94c-ddaf-4472-8589-85117862f963")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0111")
 					(unit 1)
@@ -24199,7 +24199,7 @@
 			(uuid "77302939-d7fc-46a6-b5a8-c0ecd2fcc19c")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "H2")
 					(unit 1)
@@ -24315,7 +24315,7 @@
 			(uuid "fcab9f67-9ec7-448e-9541-cc2eb6165050")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "U6")
 					(unit 3)
@@ -24397,7 +24397,7 @@
 			(uuid "55245cdc-a7e9-4009-8fd6-05b33229f856")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "C20")
 					(unit 1)
@@ -24475,7 +24475,7 @@
 			(uuid "5105dfa6-7053-4dba-9184-52b7ff054283")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0130")
 					(unit 1)
@@ -24554,7 +24554,7 @@
 			(uuid "68efc71f-1a2e-4c97-a0d8-8d93669a3c8b")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR013")
 					(unit 1)
@@ -24632,7 +24632,7 @@
 			(uuid "702f3627-80b5-4e01-9825-1f6698408dda")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0133")
 					(unit 1)
@@ -24750,7 +24750,7 @@
 			(uuid "c27c32d6-3788-45a9-b365-43dd64078f31")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "U5")
 					(unit 5)
@@ -24828,7 +24828,7 @@
 			(uuid "200d5489-2e63-461d-a369-2ab1558601ac")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR022")
 					(unit 1)
@@ -24906,7 +24906,7 @@
 			(uuid "f8628268-d0a7-41f0-a64d-b3dc698e6c8e")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0134")
 					(unit 1)
@@ -24984,7 +24984,7 @@
 			(uuid "ce43486e-a066-4c23-85ff-11078607e07a")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR014")
 					(unit 1)
@@ -25087,7 +25087,7 @@
 			(uuid "81af9fff-a8c3-4e75-997e-d5e9210e04a5")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "D10")
 					(unit 1)
@@ -25168,7 +25168,7 @@
 			(uuid "a1bc8e23-2213-45fe-a81f-797bd03ba16e")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "C11")
 					(unit 1)
@@ -25246,7 +25246,7 @@
 			(uuid "62d67cfd-41c5-475b-80f2-9a114d212034")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR05")
 					(unit 1)
@@ -25379,7 +25379,7 @@
 			(uuid "26abc637-ec1a-4081-83aa-b5f0c5fbf1ae")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "J2")
 					(unit 1)
@@ -25457,7 +25457,7 @@
 			(uuid "d3268374-c541-4750-8a4e-7fcfc02d528d")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR020")
 					(unit 1)
@@ -25535,7 +25535,7 @@
 			(uuid "b98c085b-13e9-4c0d-a3ea-8924688574e8")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR010")
 					(unit 1)
@@ -25613,7 +25613,7 @@
 			(uuid "7379e4f0-40a9-44dd-906e-5964a756cac4")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0144")
 					(unit 1)
@@ -25729,7 +25729,7 @@
 			(uuid "fcab9f67-9ec7-448e-9541-cc2eb6165051")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "U6")
 					(unit 2)
@@ -25807,7 +25807,7 @@
 			(uuid "4a792f67-8016-45ca-b04d-5b6642e71377")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0107")
 					(unit 1)
@@ -25886,7 +25886,7 @@
 			(uuid "12de76b7-6314-466f-aa84-8c44f9bbfb80")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0131")
 					(unit 1)
@@ -25964,7 +25964,7 @@
 			(uuid "ad9e11bf-06a8-467e-980f-36d62ee69a4e")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0139")
 					(unit 1)
@@ -26080,7 +26080,7 @@
 			(uuid "0a4c7291-84fe-4592-9711-63fabaf14325")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "U4")
 					(unit 1)
@@ -26168,7 +26168,7 @@
 			(uuid "04b10e43-71dd-46d8-9b95-60c03ad07133")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "Q6")
 					(unit 1)
@@ -26247,7 +26247,7 @@
 			(uuid "9f6e571d-5d52-42cc-bf1a-0f24dfcdf94f")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R27")
 					(unit 1)
@@ -26324,7 +26324,7 @@
 			(uuid "f4cf1ce9-dd4c-470c-8281-5e5f7e14d446")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0148")
 					(unit 1)
@@ -26402,7 +26402,7 @@
 			(uuid "fa564346-5108-4a68-8be5-d2ae5e688380")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0171")
 					(unit 1)
@@ -26479,7 +26479,7 @@
 			(uuid "47052958-6fd8-4a20-92c3-c9829569cb63")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0126")
 					(unit 1)
@@ -26558,7 +26558,7 @@
 			(uuid "d73b30cd-ea22-4a14-950c-86a7e7861897")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R14")
 					(unit 1)
@@ -26637,7 +26637,7 @@
 			(uuid "a3ba6bef-824c-4d9b-8d59-506708679154")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R32")
 					(unit 1)
@@ -26667,7 +26667,7 @@
 				)
 			)
 		)
-		(property "Value" "56"
+		(property "Value" "1k"
 			(at 283.21 278.13 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26717,7 +26717,7 @@
 			(uuid "1e77960b-152a-4e56-bb20-330161051b60")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R4")
 					(unit 1)
@@ -26796,7 +26796,7 @@
 			(uuid "af5f873f-aa5d-443f-98ff-5e32606a6d0b")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R24")
 					(unit 1)
@@ -26875,7 +26875,7 @@
 			(uuid "887feefc-964e-4e92-9dc5-450010ef27c0")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "TP4")
 					(unit 1)
@@ -26957,7 +26957,7 @@
 			(uuid "a964a3b5-c2cf-45c2-8397-2917190f2ca4")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "C17")
 					(unit 1)
@@ -27073,7 +27073,7 @@
 			(uuid "c27c32d6-3788-45a9-b365-43dd64078f32")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "U5")
 					(unit 2)
@@ -27152,7 +27152,7 @@
 			(uuid "142cdfb3-b3ed-4dda-8847-7628ec18ba33")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R31")
 					(unit 1)
@@ -27229,7 +27229,7 @@
 			(uuid "77aed636-efc4-49c8-b2ca-56c9dda4cfc2")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0117")
 					(unit 1)
@@ -27307,7 +27307,7 @@
 			(uuid "ab97f19f-47b2-4196-a645-60e13af98174")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR080")
 					(unit 1)
@@ -27385,7 +27385,7 @@
 			(uuid "4d784562-2b24-49e8-9961-1a83b81adb3e")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0123")
 					(unit 1)
@@ -27501,7 +27501,7 @@
 			(uuid "c27c32d6-3788-45a9-b365-43dd64078f33")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "U5")
 					(unit 3)
@@ -27579,7 +27579,7 @@
 			(uuid "6d81e884-8457-425e-b38c-0a586513bf16")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0137")
 					(unit 1)
@@ -27660,7 +27660,7 @@
 			(uuid "22256702-c30e-4075-979a-8d2dba84f672")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "C5")
 					(unit 1)
@@ -27776,7 +27776,7 @@
 			(uuid "ac9ac150-666f-4bbd-abb3-1a654259cc12")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "U9")
 					(unit 2)
@@ -27854,7 +27854,7 @@
 			(uuid "354a9c17-0f98-4e7b-817a-dc8045136157")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0138")
 					(unit 1)
@@ -27935,7 +27935,7 @@
 			(uuid "d7805c4c-6d68-45d8-96b7-2718eda23627")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "C10")
 					(unit 1)
@@ -27965,7 +27965,7 @@
 				)
 			)
 		)
-		(property "Value" "150"
+		(property "Value" "1k"
 			(at 339.09 222.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28015,7 +28015,7 @@
 			(uuid "5ea30458-c5d1-42bf-8f66-41a27512dfa9")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R6")
 					(unit 1)
@@ -28094,7 +28094,7 @@
 			(uuid "a94d0060-d536-484e-a846-901884de33de")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R34")
 					(unit 1)
@@ -28175,7 +28175,7 @@
 			(uuid "2efd34c1-3975-41ec-8594-de70df39dc94")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "C15")
 					(unit 1)
@@ -28253,7 +28253,7 @@
 			(uuid "b72f690b-9a69-4996-9812-b14f7c928d3e")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR093")
 					(unit 1)
@@ -28331,7 +28331,7 @@
 			(uuid "34530b52-e30b-4421-9099-f5d63a092d43")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0142")
 					(unit 1)
@@ -28410,7 +28410,7 @@
 			(uuid "f093d49a-32ed-40ee-a7bc-1928d57b10b0")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR026")
 					(unit 1)
@@ -28488,7 +28488,7 @@
 			(uuid "2af97b8d-633a-4934-8b5e-a30c02bc6873")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0167")
 					(unit 1)
@@ -28519,7 +28519,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMAJ17A"
+		(property "Value" "TVS 12V"
 			(at 214.63 72.3899 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28570,7 +28570,7 @@
 			(uuid "9006a93f-f282-4a3b-99af-0d9dd04df9c7")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "D23")
 					(unit 1)
@@ -28649,7 +28649,7 @@
 			(uuid "aca46397-1796-4d3d-90f5-7cad6deeeab9")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "H4")
 					(unit 1)
@@ -28765,7 +28765,7 @@
 			(uuid "ac9ac150-666f-4bbd-abb3-1a654259cc13")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "U9")
 					(unit 4)
@@ -28843,7 +28843,7 @@
 			(uuid "7b48a844-adc8-4c51-95f9-237f5acba5aa")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0162")
 					(unit 1)
@@ -28923,7 +28923,7 @@
 			(uuid "9e908cb5-8d3f-4a3e-83f5-294098ecf433")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R42")
 					(unit 1)
@@ -29001,7 +29001,7 @@
 			(uuid "6f2f7a7e-4b16-46cf-ac82-cc9e44853a4e")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0170")
 					(unit 1)
@@ -29117,7 +29117,7 @@
 			(uuid "fcab9f67-9ec7-448e-9541-cc2eb6165052")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "U6")
 					(unit 4)
@@ -29195,7 +29195,7 @@
 			(uuid "7a7b8b5c-3838-4ecd-ac87-9c2de14531e2")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "#PWR0145")
 					(unit 1)
@@ -29273,7 +29273,7 @@
 			(uuid "da812b06-f0a0-4f40-bc09-1f8ad19e8a0f")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "TP14")
 					(unit 1)
@@ -29303,7 +29303,7 @@
 				)
 			)
 		)
-		(property "Value" "56"
+		(property "Value" "1k"
 			(at 283.21 255.27 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29353,7 +29353,7 @@
 			(uuid "35ae6c79-264e-4c68-b7ea-a76457f59357")
 		)
 		(instances
-			(project "BSPD_2.0"
+			(project "ES_BSPD_HW"
 				(path "/b0d7ceae-0d9d-442d-8671-f7c27f3017ee"
 					(reference "R36")
 					(unit 1)
